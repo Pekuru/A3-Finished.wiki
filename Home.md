@@ -8,12 +8,12 @@ Uiteindelijk is en blijft ArmA een spel. Het doel is om plezier te hebben. In on
 
   <b>Technische informatie</b><br>
   <i><sup>De technische beginselen om te starten met spelen</sup></i><br>
-  <br><br>
+  <br>
 
   <b>Tactische informatie</b><br>
   <i><sup>Tactieken, technieken en procedures</sup></i><br>
-  <br><br>
+  <br>
 
   <b>Informatie voor missiemakers</b><br>
   <i><sup>Informatie en tools voor (nieuwe) missiemakers voor het maken van scenarios voor de vrijdagsessies</sup></i><br>
-  <br><br>
+  <br>
